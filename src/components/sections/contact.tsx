@@ -32,7 +32,7 @@ const contactInfo = [
   {
     icon: MapPin,
     label: 'Dirección',
-    value: 'Bogotá, D.C., Colombia',
+    value: 'Armenia, Quindio., Colombia',
     href: '#',
     description: 'Calle 45 # 15-20, Oficina 301',
   },
